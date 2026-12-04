@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Moved</title>
+<script>
+// The menu screens moved to the fivedaughtersbakery GitHub org (2026-12). Old addresses forward there, keeping the
+// path and the store setting (?loc=...). Only the three menu repos forward; anything else shows a plain note.
+(function () {
+  var parts = location.pathname.split("/");
+  var repo = parts[1];
+  if (["menu-display-horizontal", "menu-display-portrait", "menu-display-beverages"].indexOf(repo) !== -1) {
+    location.replace("https://fivedaughtersbakery.github.io" + location.pathname + location.search + location.hash);
+  }
+})();
+</script>
+<style>body{font:18px/1.5 system-ui,sans-serif;margin:2rem;color:#333}</style></head>
+<body><p>This menu screen has moved to <a href="https://fivedaughtersbakery.github.io/">fivedaughtersbakery.github.io</a>. Forwarding…</p></body></html>
